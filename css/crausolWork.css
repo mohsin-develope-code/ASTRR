@@ -1,0 +1,235 @@
+
+.card-carousel-1 {
+  width: 100%;
+  min-height: 100vh;
+  padding: 50px 50px;
+  background: #000000;
+  color: #fff;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-carousel-1 h2 {
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+  font-weight: 500;
+  color: white;
+
+}
+
+
+
+/* Carousel Layout */
+.carousel-wrapper-1 {
+  position: relative;
+  width: 90%;
+  margin: 40px 0;
+  display: flex;
+  align-items: center;
+  padding: 0 40px;
+  
+}
+
+
+
+
+.carousel-container-1 {
+  width: 100%;
+  margin: auto;
+  overflow: hidden;
+  padding: 10px 30px;
+  text-align: center                    ;
+}
+
+
+
+.carousel-track-1 {
+  display: flex;
+  /* width: 300px; */
+  /* overflow: hidden; */
+  /* position: relative; */
+  transition: transform 0.8s ease;
+  gap: 40px;
+}
+
+/* Card Style */
+
+.crausol-card-1 {
+  width: 300px;
+  height: 400px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+
+
+.crausol-card-1 img {
+  width: 100%;
+  height: 70%;
+  /* border-radius: 20px; */
+  object-fit: cover;
+  object-position: top;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  transition: all 0.4s ease;
+}
+
+.pro-head{
+  /* background-color: red; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 6px;
+}
+
+.pro-head h3{
+  color: #fff;
+  font-size: 18px;
+  margin-top: 9px;
+}
+
+.pro-head p{
+  font-size: 13px;
+  color: rgb(172, 177, 182);
+  line-height: 1.2;
+}
+
+.crausol-card-1:hover img {
+  filter: brightness(70%);
+  transform: translateY(-8px)
+}
+
+
+
+/* Navigation Buttons */
+.prev-btn, .next-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 10px 15px;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+  z-index: 5;
+}
+
+.prev-btn:hover, .next-btn:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.prev-btn {
+  transform: translateY(-50%);
+  /* position: absolute; */
+  left: -10px;
+}
+
+.next-btn {
+  transform: translateY(-50%);
+  /* position: absolute; */
+  right: -10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .crausol-card {
+    min-width: 240px;
+  }
+
+  .carousel-wrapper-1 {
+  position: relative;
+  width: 100%;
+  margin: 40px 0;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  
+}
+
+  .prev-btn, .next-btn {
+    font-size: 1.5rem;
+  }
+
+  .card-carousel-1 h2 {
+  margin-bottom: 25px;
+  font-size: 2.2rem;
+}
+
+
+.crausol-card-1 {
+  width: 280px;
+  height: 370px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+
+
+}
+
+
+
+
+
+/*Experiment of carousel*/
+.carousel-container-ex {
+  width: 680px;
+  margin: auto;
+  position: relative;
+}
+
+.carousel-wrap-ex{
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.carousel-ex {
+  display: flex;
+  gap: 20px;
+  transition: transform 0.5s ease-in-out;
+}
+
+.card-ex {
+  width: 200px;
+  height: 150px;
+  background: #007bff;
+  color: white;
+  font-size: 28px;
+  margin-right: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+}
+
+.prev-btn-ex, .next-btn-ex {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: black;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-size: 22px;
+  border-radius: 8px;
+  opacity: 0.8;
+}
+
+.prev-btn-ex { left: 0; }
+.next-btn-ex { right: 0; }
+

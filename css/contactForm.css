@@ -1,0 +1,193 @@
+
+.container-form {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  background-color: #F7F7F5;
+  gap: 80px;
+  width: 100%;
+  padding: 100px 100px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.contact-right-side{
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+.contact-right-side h1{
+  padding-bottom: 20px;
+  font-weight: 600;
+}
+
+.contact-right-side h2{
+  font-size: 1.2rem;
+  /* line-height: 1.5; */
+}
+
+.contact-right-side h3{
+  font-size: 1.5rem;
+  color: rgba(68, 30, 30, 0.87);
+}
+
+.contact-right-side h5{
+  font-size: 1.3rem;
+  padding-bottom: 10px;
+}
+
+.contact-right-side p{
+  font-size: 1rem;
+  padding-bottom: 10px;
+}
+
+
+.contact-locate{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;  
+  padding-top: 20px;
+}
+
+
+
+.contact-left-side{
+  width: 50%;
+  padding: 0 60px;
+}
+
+.contact-left-side h2{
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+
+.input-group-form {
+  margin-bottom: 15px;
+}
+
+label {
+  font-weight: bold;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.btn-div{
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+.btn-div a{
+  color: white;
+}
+
+.container-form button {
+  width: 40%;
+  padding: 12px;
+  background: #4CAF50;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.container-form button:hover {
+  background: #45a049;
+}
+
+#successMsg {
+  margin-top: 15px;
+  text-align: center;
+  color: green;
+  font-weight: bold;
+}
+
+
+
+@media(max-width: 900px){
+
+  .container-form{
+    flex-direction: column;
+    width: 100%;
+    padding: 60px;
+    height: fit-content;
+    /* background: #4CAF50; */
+  }
+
+  .container-form button{
+    width: 40%;
+  }
+
+  .contact-right-side{
+    width: 100%;
+}
+
+.contact-left-side{
+  width: 100%;
+}
+
+.contactForm{
+  width: 100%;
+  background-color: #4CAF50;
+}
+
+
+
+
+.contact-right-side h1{
+  padding-bottom: 10px;
+  font-size: 1.8rem;
+}
+
+.contact-right-side h2{
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.contact-right-side h3{
+  font-size: 1.3rem;
+}
+
+.contact-right-side h5{
+  font-size: 1.2rem;
+  padding-bottom: 10px;
+}
+
+.contact-right-side p{
+  font-size: 0.9rem;
+  padding-bottom: 10px;
+}
+
+.container-form button {
+  width: 60%;
+}
+
+
+}
+
+
+
+
+#map {
+            
+            height: 100%;
+            width: 100%;
+}

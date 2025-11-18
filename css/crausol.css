@@ -1,0 +1,536 @@
+
+.about-us {
+    width: 100%;
+    height: 800px;
+    background-color: #F7F7F5;
+    padding: 50px 100px;
+}
+
+.about-us-head {
+    font-size: 40px;
+    margin-bottom: 20px;
+
+}
+
+.main-about {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 40px;
+    width: 60%;
+}
+
+.main-about-h1 {
+    font-size: 35px;
+    font-weight: 600;
+    color: black;
+}
+
+.main-about-h3 {
+    font-size: 25px;
+    color: black;
+}
+
+.main-about-p {
+    font-size: 15px;
+    color: grey;
+}
+
+
+.container-slice {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    gap: 80px;
+}
+
+
+
+
+@media(max-width: 991px) {
+  .about-us{
+    height: fit-content;
+    width: 100%;
+  }
+
+    .container-slice {
+      flex-direction: column;
+      width: 100%;
+      justify-content: center;
+      align-items: center;
+      gap: 50px;
+      padding:10px 0px
+    } 
+
+    .about-us-head{
+      font-size: 2.2rem;
+      font-weight: 600;
+    }
+
+    .main-about-h1{
+      font-size: 2rem;
+    }
+
+    .main-about-h3{
+      font-size: 1.4rem;
+    }
+
+    .main-about-p{
+      font-size: 1rem;
+    }
+
+  .main-about {
+    gap: 40px;
+    padding: 10px 0px;
+    width: 100%;
+    align-items: center;
+}
+
+    .four-card {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    height: fit-content;
+    }
+
+    .two-card {
+      width: 50%;
+      height: auto;
+    }
+
+   .card {
+    width: 150px;
+    height: 200px;
+    }
+
+    .card img{
+      width: 150px;
+      height: 180px;
+    }
+
+
+
+
+}
+
+
+
+
+
+
+
+.four-card {
+    width: 60%;
+    display: flex;
+    gap: 60px;
+
+}
+
+
+/* Single Card */
+.card {
+  width: 230px;
+  height: 310px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card img {
+  width: 240px;
+  height: 240px;
+  object-fit: cover;
+}
+
+.card-content {
+  height: 50px;
+  padding: 10px;
+  text-align: center;
+}
+
+.card h3 {
+  font-size: 1.1rem;
+  align-items: center;
+}
+
+
+.two-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+
+.right-card-down {
+    padding-top: 50px;
+}
+
+.left-card-down {
+    padding-bottom: 50px;
+}
+
+
+
+.card:hover .image-box::after {
+  background: rgba(0, 0, 0, 0.4); /* Blackish layer */
+}
+
+.card:hover img {
+  transform: scale(1.05); /* Slight zoom */
+}
+
+
+
+
+
+
+
+/*//////////////////////////////////////////////////////////*/
+
+
+/*//////////////////////////////////////////////////////////*/
+
+
+/*//////////////////////////////////////////////////////////*/
+
+
+/*//////////////////////////////////////////////////////////*/
+
+
+/*//////////////////////////////////////////////////////////*/
+
+
+
+
+/* Crausol Start----------------------------------------------- */
+
+.card-carousel {
+  width: 100%;
+  min-height: 100vh;
+  padding: 50px 20px;
+  background: #000000;
+  color: #fff;
+  text-align: center;
+  /* overflow: hidden; */
+}
+
+.card-carousel h2 {
+  margin-bottom: 60px;
+  font-size: 2.5rem;
+  font-weight: 500;
+  color: white;
+
+}
+
+
+
+
+
+/* Carousel Layout */
+.carousel-wrapper {
+  position: relative;
+  width: 90%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-container {
+  width: 100%;
+  overflow: hidden;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.8s ease;
+  gap: 40px;
+}
+
+/* Card Style */
+.crausol-card {
+  width: 300px;
+  height: 500px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  /* transition: transform 0.3s ease; */
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.crausol-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* margin-bottom: 15px; */
+  transition: all 0.4s ease;
+}
+
+.crausol-card:hover img {
+  filter: brightness(70%);
+  transform: scale(1.05);
+}
+
+.crausol-card:hover {
+  transform: translateY(0px);
+}
+
+/* Navigation Buttons */
+.prev-btn, .next-btn {
+  background:#F7941D;
+  background-color: #F7941D;
+  border: none;
+  color: white;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 10px 15px;
+  border-radius: 50%;
+  transition: background 0.3s ease;
+  z-index: 5;
+}
+
+.prev-btn:hover, .next-btn:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.prev-btn {
+  position: absolute;
+  left: -10px;
+}
+
+.next-btn {
+  position: absolute;
+  right: -10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .crausol-card {
+    min-width: 240px;
+  }
+
+  .prev-btn, .next-btn {
+    font-size: 1.5rem;
+  }
+
+  .card-carousel h2 {
+  margin-bottom: 60px;
+  font-size: 2rem;
+}
+}
+
+
+
+
+
+/*====================================================*/
+/* safety shoes uses */
+
+.category-area{
+  min-height: 100vh;
+  width: 100%;
+  padding: 50px 0;
+  background-color: #F7F7F5;
+}
+
+
+
+
+.safety-main{
+  text-align: center;
+  padding: 50px;
+}
+
+.safety-head{
+  font-size: 3rem;
+  color: #000000;
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.safety-p {
+  font-size: 1.7rem;
+  color: grey;
+  line-height: 30px;
+
+}
+
+
+
+.img-container{
+  height: 190px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  transition: all 0.s ease 0s; 
+}
+
+.safety-img:hover {
+  filter: brightness(70%);
+}
+
+
+.img-container-side{
+  height: 410px;
+  width: 100%;
+}
+
+.safety-img{
+   object-fit: cover;
+   object-position: center; 
+   width: 100%;
+   height: 100%;
+}
+
+
+@media(max-width: 900px){
+
+  .safety-head{
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.safety-p {
+  font-size: 1rem;
+  color: grey;
+  line-height: 30px;
+
+}
+
+}
+
+
+
+
+
+
+/* ////////////////////////////////////////////////////////////// */
+
+/* ////////////////////////////////////////////////////////////// */
+
+/* ////////////////////////////////////////////////////////////// */
+
+
+/* ARMY CARD CAROUSEL  */
+
+
+
+.card-carousel-army {
+  display: flex;
+  align-items: start;
+  justify-content: center;
+
+  width: 100%;
+  min-height: 100vh;
+  padding: 50px 20px;
+  background: #000000;
+  text-align: center;
+}
+
+.army-content{
+  width: 30%;
+  padding: 70px 0 10px 100px;
+}
+
+.army-content h1{
+  font-size: 3rem;
+  color: white;
+  text-align: left;
+  font-weight: 600;
+
+}
+
+.army-content h3{
+  font-size: 1rem;
+  text-align: left;
+  color: #fff;
+  margin-bottom: 10px;
+  padding-top: 20px;
+}
+
+
+
+
+/* Carousel Layout */
+.carousel-wrapper-army {
+  position: relative;
+  width: 50%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-container-army {
+  width: 100%;
+  overflow: hidden;
+}
+
+.carousel-track-army {
+  display: flex;
+  transition: transform 0.8s ease;
+  gap: 40px;
+}
+
+/* Card Style */
+.crausol-card-army {
+  width: 300px;
+  height: 500px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  /* transition: transform 0.3s ease; */
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.crausol-card-army img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* margin-bottom: 15px; */
+  transition: all 0.4s ease;
+}
+
+.crausol-card-army:hover img {
+  filter: brightness(70%);
+  transform: scale(1.05);
+}
+
+.crausol-card-army:hover {
+  transform: translateY(0px);
+}
+
+
+@media(max-width: 900px) {
+
+  .card-carousel-army{
+    flex-direction: column;
+     padding: 10px 20px;
+  }
+
+.army-content{
+  width: 100%;
+}
+
+.carousel-wrapper-army {
+  width: 70%;
+  margin: auto;
+  padding: 20px;
+}
+
+
+
+}
